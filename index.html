@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rogan Amuhgwa | Frontend Developer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--header/navigation-->
+<header>
+    <nav class="navbar">
+        <div class="logo">Rogan Amuhgwa</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!--Hero Section-->
+<section class="hero">
+<img src="InCollage_20250127_212959456 (1).jpg" alt="my profile picture">
+<div class="hero-content">
+    <h1>Hello, I'm Gweji Rogan Amuhgwa</h1>
+    <p>Full Stack Developer | HTML, CSS, JavaScript, PHP and MySQL| Creating Beautiful and Responsive and dynamic Websites</p>
+</div>
+</section>
+
+<!--About Section-->
+<section id="about" class="about">
+    <div class="container">
+        <h2>About Me</h2>
+        <p>I am a passionate full-stack developer with experience building responsive and interactive websites using HTML,
+            CSS, JavaScript, PHP and MySQL. I love turning ideas into user-friendly websites.
+        </p>
+        <div class="skills">
+            <span>HTML5</span>
+            <span>CSS</span>
+            <span>JavaScript(Basics)</span>
+            <span>PHP and MySQL(Basics)</span>
+            <span>Responsive Design</span>
+            <span>Git & GitHub</span>
+        </div>
+    </div>
+</section>
+
+<!--project section-->
+<section id="project" class="projects">
+    <div class="container">
+        <h2>My Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <img src="Screenshot (31).png" alt="project 1">
+                <h3>Educam</h3>
+                <p>An educational website with courses and Quiz build with HTML, CSS and JavaScript</p>
+            </div>
+            <div class="project-card">
+                <img src="Screenshot (30).png" alt="Project 2">
+                <h3>Blog Website</h3>
+                <p>A simple blog website built with HTML, CSS and PHP.</p>
+            </div>
+            <div class="project-card">
+                <img src="Screenshot (23).png" alt="Project 3">
+                <h3>Landing Page</h3>
+                <p>A responsive landing page built with html css and JavaScript.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--contact section-->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2 class="contact-me">Contact Me</h2>
+                <h3>Let's Work Together</h3>
+                <p>
+                    I'm always interested in hearing about new<br> projects and opportunities.
+                    Whether you have<br> a question or just want to say hi,<br> feel free to reach out!
+                </p>
+              <p class="cont">www.amuhgwa@gmail.com<br> +(237) 658738327 <br>Bamenda, Cameroon</p>
+       
+        <form id="contact-form" action="https://formspree.io/f/mdkdrvbn" method="POST">
+        <input type="hidden" name="_replyto" value="amuhgwa@email.com">
+        <label>
+        <input type="text"  name="name" placeholder="Your Name" required>
+        </label>
+        <label>
+        <input type="email" name="email" placeholder="Your Email" required>
+        </label>
+        <label>
+        <textarea  name="message" placeholder="Your Message" required></textarea>
+        </label>
+        <!--optional subject-->
+        <input type="hidden" name="_subject" value="New portolio message">
+        <button type="submit" class="btn">Send Message</button>
+        <p id="form-status" aria-live="polite"></p>
+        </form>
+        </div>
+    </div>
+</section>
+
+<!--footer-->
+<footer>
+    <p>&copy;2025 Rogan Amuhgwa | Frontend Developer</p>
+    <div class="social-links">
+        <a href="#" target="_blank">GitHub</a>
+        <a href="#" target="_blank">Linked</a>
+        <a href="#" target="_blank">Twitter</a>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
